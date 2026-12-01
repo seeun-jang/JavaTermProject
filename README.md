@@ -2,6 +2,13 @@
 
 ![LOOP AI Manager — Java Swing · JDBC · Oracle](docs/images/cover.png)
 
+**JAVA 기초 · 기말고사 대체 과제**
+
+민경주 교수님 · 인공지능소프트웨어학과 1학년  
+2601110299 장세은
+
+---
+
 # LOOP AI Manager
 
 **질문에서 이해까지, 배움을 연결하다.**
@@ -188,14 +195,3 @@ JavaTermProject/
 | SQL Developer 원본 | [SQLDeveloper_export.sql](sql/original/SQLDeveloper_export.sql) |
 | SQL 파일 설명 | [내보내기 출처·보정 사항·검증](sql/README.md) |
 | 프로젝트 소스 | [Java 소스 코드](src/main/java/com/loopai) |
-
----
-
-<div align="center">
-
-**JAVA 기초 · 기말고사 대체 과제**
-
-민경주 교수님 · 인공지능소프트웨어학과 1학년  
-2601110299 장세은
-
-</div>
