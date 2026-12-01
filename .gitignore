@@ -1,0 +1,24 @@
+# Build artifacts
+target/
+*.class
+*.log
+
+# Local IDE and database connection settings
+.idea/
+*.iml
+.vscode/
+.env
+.env.*
+!.env.example
+*dataSources*
+*.jks
+*.p12
+*.pfx
+Wallet*/
+
+# Local backups and OS metadata
+*.backup-*.txt
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
