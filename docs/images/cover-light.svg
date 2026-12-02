@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460" role="img" aria-label="LOOP AI Manager — Java Swing, JDBC, Oracle">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fefefe"/>
+      <stop offset="100%" stop-color="#f5f5f5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="460" rx="18" fill="url(#bg)"/>
+  <path d="M1440 120H1210Q1160 120 1160 170V265Q1160 310 1115 310H1020Q965 310 965 367V460" fill="none" stroke="#e7e7e7" stroke-width="2"/>
+  <path d="M1440 225H1330Q1275 225 1275 280V326Q1275 380 1220 380H1130" fill="none" stroke="#ececec" stroke-width="2"/>
+  <rect x="96" y="130" width="160" height="160" rx="33" fill="#171717"/>
+  <path d="M176 211C155 183 130 183 130 210C130 237 159 237 176 211C195 183 222 183 222 210C222 237 193 237 176 211" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="310" y="151" font-family="Arial, Noto Sans KR, sans-serif" font-weight="700" letter-spacing="3" font-size="23" fill="#676767">JAVA SWING  /  JDBC  /  ORACLE</text>
+  <text x="302" y="242" font-family="Arial, Noto Sans KR, sans-serif" font-weight="800" letter-spacing="-3" font-size="82" fill="#151515">LOOP AI</text>
+  <text x="310" y="299" font-family="Arial, Noto Sans KR, sans-serif" font-weight="400" font-size="29" fill="#696969">Learning Management Workspace</text>
+  <line x1="96" y1="354" x2="910" y2="354" stroke="#dedede" stroke-width="2"/>
+  <text x="96" y="396" font-family="Noto Sans KR, Malgun Gothic, Arial, sans-serif" font-size="20" fill="#858585">질문에서 이해까지, 배움을 연결하다.</text>
+</svg>
