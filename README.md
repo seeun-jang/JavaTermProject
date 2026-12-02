@@ -1,6 +1,6 @@
 <div align="center">
 
-![LOOP AI Manager — Java Swing · JDBC · Oracle](docs/images/cover.png)
+![LOOP AI Manager — Java Swing · JDBC · Oracle](docs/images/cover-light.svg)
 
 **JAVA 기초 · 기말고사 대체 과제**
 
