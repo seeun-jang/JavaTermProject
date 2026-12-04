@@ -13,6 +13,8 @@
 
 **질문에서 이해까지, 배움을 연결하다.**
 
+[실제 DB와 연결해서 만든 서버](ttps://loop-ai-db.onrender.com/)
+
 Java Swing과 Oracle JDBC로 구현한 학습 관리 데스크톱 애플리케이션
 
 `Java 17+` · `Swing` · `JDBC` · `Oracle` · `Maven`
