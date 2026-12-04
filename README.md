@@ -5,7 +5,7 @@
 **JAVA 기초 · 기말고사 대체 과제**
 
 민경주 교수님 · 인공지능소프트웨어학과 1학년  
-2601110299 장세은
+장세은
 
 ---
 
@@ -101,7 +101,7 @@ erDiagram
 | `LOOP_PROMPT_EXPERIMENTS` | 회원별 프롬프트 비교 실험 질문 |
 | `LOOP_EXPERIMENT_RESULTS` | 실험별 A/B 프롬프트와 응답 |
 
-세부 속성과 E-R Diagram은 [보고서 PDF](docs/report/LOOP_AI_Manager_JAVA기초_기말보고서_2601110299_장세은.pdf)에 수록했습니다. SQL 파일의 출처와 실행 안내는 [SQL 안내](sql/README.md)를 확인해 주세요.
+세부 속성과 E-R Diagram은 [보고서 PDF](docs/report/LOOP_AI_Manager_JAVA기초_기말보고서_장세은.pdf)에 수록했습니다. SQL 파일의 출처와 실행 안내는 [SQL 안내](sql/README.md)를 확인해 주세요.
 
 ## 실행 방법
 
@@ -195,7 +195,7 @@ JavaTermProject/
 
 | 자료 | 바로 보기 |
 | :--- | :--- |
-| 기말 보고서 PDF | [LOOP AI Manager · JAVA 기초 기말보고서](docs/report/LOOP_AI_Manager_JAVA기초_기말보고서_2601110299_장세은.pdf) |
+| 기말 보고서 PDF | [LOOP AI Manager · JAVA 기초 기말보고서](docs/report/LOOP_AI_Manager_JAVA기초_기말보고서_장세은.pdf) |
 | SQL 제출 파일 | [JavaTermProject.sql](sql/JavaTermProject.sql) |
 | SQL Developer 원본 | [SQLDeveloper_export.sql](sql/original/SQLDeveloper_export.sql) |
 | SQL 파일 설명 | [내보내기 출처·보정 사항·검증](sql/README.md) |
