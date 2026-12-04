@@ -16,7 +16,7 @@
 **연계 프로젝트 · LOOP AI 웹 서비스**  
 [웹 서비스 바로 체험하기 (Render)](https://loop-ai-db.onrender.com/) · [웹 프로젝트 소스코드](https://github.com/seeun-jang/LOOP-AI-DB)
 
-> **교수님께 안내:** 위 링크는 데이터베이스 실무 과목에서 개발한 **LOOP AI 웹 버전(FastAPI + Supabase PostgreSQL)**입니다. 이 저장소의 **Java 기초 기말과제는 Java Swing + JDBC + Oracle로 구현한 별도 데스크톱 프로그램**으로, 웹 링크에서는 Java GUI가 실행되지 않습니다. Java 프로그램의 실제 작동 화면과 소스코드는 아래 [실행 화면](#실행-화면)과 [실행 방법](#실행-방법)에서 확인할 수 있습니다. Render 무료 서버는 첫 접속이 다소 느릴 수 있습니다.
+> **교수님께 안내:** 위 링크는 데이터베이스 실무 과목에서 개발한 LOOP AI 웹 버전(FastAPI + Supabase PostgreSQL)입니다. 이 저장소의 **Java 기초 기말과제는 Java Swing + JDBC + Oracle로 구현한 별도 데스크톱 프로그램**으로, 웹 링크에서는 Java GUI가 실행되지 않습니다. Java 프로그램의 실제 작동 화면과 소스코드는 아래 [실행 화면](#실행-화면)과 [실행 방법](#실행-방법)에서 확인할 수 있습니다. Render 무료 서버는 첫 접속이 다소 느릴 수 있습니다.
 
 Java Swing과 Oracle JDBC로 구현한 학습 관리 데스크톱 애플리케이션
 
